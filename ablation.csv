@@ -1,0 +1,7 @@
+ablation,setting,mAP@0.5
+strength,T=0.25,0.5164719309788307
+strength,T=0.35,0.49317144217146164
+strength,T=0.45,0.46552010499508284
+parts,gamma only,0.5164719309788307
+parts,CLAHE only,0.5406346928324337
+parts,both (proposed),0.5174504895442403

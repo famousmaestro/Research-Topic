@@ -1,0 +1,11 @@
+{
+ "python": "3.13.16",
+ "torch": "2.14.1+cu130",
+ "ultralytics": "8.4.225",
+ "opencv": "5.1.0",
+ "gpu": "Tesla T4",
+ "weights": "yolov8n.pt",
+ "seed": 42,
+ "dataset": "hongngnguyn/exdarkdataset",
+ "access_date": "2026-12-02"
+}
