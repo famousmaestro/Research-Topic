@@ -45,6 +45,7 @@ The dataset includes the following 20 classes:
 | 17  | Screen            | 4 |
 | 18  | Trash Can         | 4 |
 | 19  | Fan               | 2 |
+| 20  | Abriz             | 2 |
 |     | **Total (specified instances)** | **46** |
 
 **Note:** The numbers in the class distribution table represent object instances (annotations), not necessarily the number of images. A single image may contain multiple objects, potentially belonging to different classes. Therefore, the total number of instances does not have to match the total number of images. The PCU count has not been specified.
