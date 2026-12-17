@@ -7,7 +7,7 @@ This project focuses on collecting images under two different lighting condition
 - **Low-Light:** Images captured in low-light environments.
 - **High-Light:** Images captured in high-light environments.
 
-The dataset contains **44 images** distributed across **20 object classes**.
+The dataset contains **48 images** distributed across **20 object classes**.
 
 ## 2. Dataset Link
 
@@ -18,7 +18,7 @@ The dataset contains **44 images** distributed across **20 object classes**.
 | Description             | Quantity |
 | ----------------------- | -------: |
 | Total Number of Classes |       20 |
-| Total Number of Images  |       44 |
+| Total Number of Images  |       48 |
 
 ## 4. Classes Distribution
 
@@ -38,7 +38,7 @@ The dataset includes the following 20 classes:
 | 10  | Motorcycle        | 2 |
 | 11  | Mouse             | 4 |
 | 12  | PC                | 2 |
-| 13  | PCU               | Not specified |
+| 13  | PCU               | 2 |
 | 14  | Pen               | 2 |
 | 15  | Player            | 2 |
 | 16  | Pocket Tissues    | 2 |
@@ -53,15 +53,15 @@ The dataset includes the following 20 classes:
 
 The project was prepared by the following students:
 
-1. Abderrazzak Karoui
-2. Adnane Boughezala
-3. Wassim Zid
+1. **Abderrazzak Karoui**
+2. **Adnane Boughezala**
+3. **Wassim Zid**
 
 ## 6. Project Summary
 
 - **Project Name:** Project 22 – Low-Light & High-Light Collection Project
 - **Dataset Platform:** Roboflow
 - **Number of Classes:** 20
-- **Total Images:** 44
+- **Total Images:** 48
 - **Total Specified Object Instances:** 46 (excluding PCU)
 - **Students:** 3
